@@ -42,3 +42,5 @@ public static Boolean uploadFile(String serverURL, File file) {
     return false;
 }
 ```
+
+Адрес изображения появится в поле `avatar_url` юзера.
