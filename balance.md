@@ -2,7 +2,7 @@
 
 Повышает уровень защиты своего здания на 1 за деньги по прайсу. Если денег не хватает, возвращает ошибку.
 
-`/building/:id/upgrade?type=armor`
+`/buildings/:id/upgrade?type=armor`
 
 `id` - id здания
 
@@ -16,7 +16,7 @@
 
 понижает уровень защиты чужого здания на 1 за деньги по прайсу. Если денег не хватает, возвращает ошибку.
 
-`/building/:id/downgrade?type=armor`
+`/buildings/:id/downgrade?type=armor`
 
 `id` - id здания
 
