@@ -37,5 +37,5 @@
 Возвращает
 
 ```json
-{response:1}
+{"response":1}
 ```
