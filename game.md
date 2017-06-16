@@ -1,3 +1,12 @@
+## Новая игра
+
+`/games/new`
+
+Параметры:
+
+- `building_id` - ID здания
+- `brick_id` - ID кирпича
+
 ## Проверка 
 
 `/games/check`
